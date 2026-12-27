@@ -1,2 +1,2 @@
-departments = ["HR", "Engineering", "Sales"]
+departments = ["HR", "Engineering", "Sales", "Support"]
 print("Departments:", departments)
